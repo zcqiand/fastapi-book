@@ -1,0 +1,23 @@
+# Python 可再生目录
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 本地产物（可重建）
+*.db
+*.sqlite3
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+.state/
